@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @diaboy96
 - 👀 I’m interested in backend development
-- 💻 I have more than 8 years of practical experiences with Backend development (Java, PHP)
+- 💻 I have more than 8 years of practical experiences with Backend development (Primarily Java, Spring Boot)
 - 💞️ I’m looking to collaborate on bigger projects like information systems etc.
 - 📫 How to reach me:
   - Email: martin.davidik@email.cz
-  - LinkedIn: https://www.linkedin.com/in/martindavidik/
-  - Website: www.martindavidik.cz
+  - LinkedIn: https://linkedin.com/in/martindavidik/
+  - Website: https://martindavidik.cz/en
